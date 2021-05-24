@@ -17,12 +17,13 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |7.|What would be the weight of machine?|2.5 to 3 kg|Objective|
 |8.|What would be the mode of Gaming Machine whether online or offline?|offline|Objective|
 |9.|What age of peoples can play this game?|Above 5 years all can play this|Constraint|
-|10.|Is machine should be user friendly?|Yes|Objective|
+|10.|Is machine should be user-friendly?|Yes|Objective|
 |11.|What kind of material used to build the model?|A transparent plastic sheet, plywood, plastic|Objective|
 |12.|which type of ball is used?|steel ball|Objective|
 |13.|What should be limit for the game machine working?|No limit|Objective|
 |14.|Should the machine is portable or fixed?|Portable|Objective|
-|15.|How often it helpful for kids?|Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home|Function|
+|15.|What would be the shape of the model?|A right angled triangular prism with a very small angle|Objective|
+|16.|How often it helpful for kids?|Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home|Function|
 
 ### 1.2 Basic survey and requirements
                   Table 2:Observation from a literature survey
@@ -44,9 +45,10 @@ step 1: Prepare a list of design objectives
 |7.|steel ball is used to play the game|
 |8.|A transparent plastic sheet, plywood, plastic is used to build the model|
 |9.|The machine is portable| 
+|10.|Shape of the model should a right angled triangular prism with a very small angle|
 
 ### Problem definition version 1.1
-Design a crazy ball gaming machine which is Electricity oriented  in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable.
+Design a crazy ball gaming machine which is Electricity oriented  in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable and Shape of the model should be a right angled triangular prism with a very small angle.
 
 ### 1.4 Identify Constraint
 step 1:Prepare a list of design constraints
@@ -62,7 +64,7 @@ step 1:Prepare a list of design constraints
 
 
 ### Problem Definition version 1.2:
-Design a Crazy ball gaming machine which is Electricity oriented in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable. And cost of machine should be around under 5000,and game is going to start by pressing single button, Only one member can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game.
+Design a Crazy ball gaming machine which is Electricity oriented in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable and Shape of the model should be a right angled triangular prism with a very small angle, cost of machine should be around under 5000,and game is going to start by pressing single button, Only one member can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game.
 
 
 
@@ -75,7 +77,7 @@ step 1:Prepare a list of design constraint
 |1.|It is entertaining for kids means Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home|
 
 ### Problem definition version 1.3:
-Design a Crazy ball gaming machine which is Electricity oriented in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable. And cost of machine should be around under 5000,and game is going to start by pressing single button, Only one member can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game. and also this machine is entertaining for kids means Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home
+Design a Crazy ball gaming machine which is Electricity oriented in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable and Shape of the model should be a right angled triangular prism with a very small angle, cost of machine should be around under 5000,and game is going to start by pressing single button, Only one member can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game. and also this machine is entertaining for kids means Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home
  
 
 
