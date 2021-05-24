@@ -1,6 +1,7 @@
 # 1.Problem Definition
 ## Need statement:
 A new shopping mall in hubballi is interested in having an innovative interactive robotic game in their gaming center. though the client mentioned the claw machine as an example, they are not very keen on that game machine.
+## Name of the Game :Crazy Ball
 ### 1.1 Questions and Answers
  
                         Table 1: Questions and Answers
@@ -9,16 +10,19 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |-------|---------------------------------------|---------------------------------|--------------------------|
 |1.|The Machine should be battery oriented or electrical?|Electrical Oriented|Objective|
 |2.|The cost of machine should be what?|Under 5000|Constraint|
-|3.|Is Scores should be Displayed on the machine?|Yes|Objective|
+|3.|Does the model involve a display to show the progress in the game time?|Yes|Objective|
 |4.|The game will start after pressing single button or more buttons else?|Single button|constraint|
-|5.|Is any LED Lightings are required in the screen of game?|Required|Objective|
-|6.|How many members play at a time?|One|Constraints|
-|7.|What should be Overall dimension of the machine?|3ft x 3ft x 3ft|Constraint|
-|8.|What would be the weight of machine?|It should be light weight as possible|Objective|
-|9.|What would be the mode of Gaming Machine whether online or offline?|offline|Objective|
+|5.|How many members play at a time?|One|Constraints|
+|6.|What should be Overall dimension of the machine?|2ft x 2ft x 2ft|Constraint|
+|7.|What would be the weight of machine?|2.5 to 3 kg|Objective|
+|8.|What would be the mode of Gaming Machine whether online or offline?|offline|Objective|
+|9.|What age of peoples can play this game?|Above 5 years all can play this|Constraint|
 |10.|Is machine should be user friendly?|Yes|Objective|
-|11.|Is the gaming Machine should be smart one with touch screen or it should include buttons?|If anyone is fine|Function|
-|12.|The game is also played by kids is it ok?|yes sure, it will enhances imaginative play and creativity|Function|
+|11.|What kind of material used to build the model?|A transparent plastic sheet, plywood, plastic|Objective|
+|12.|which type of ball is used?|steel ball|Objective|
+|13.|What should be limit for the game machine working?|No limit|Objective|
+|14.|Should the machine is portable or fixed?|Portable|Objective|
+|15.|How often it helpful for kids?|Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home|Function|
 
 ### 1.2 Basic survey and requirements
                   Table 2:Observation from a literature survey
@@ -33,14 +37,17 @@ step 1: Prepare a list of design objectives
 |Sl.No|Objectives|
 |----------|----------------------------------------------|
 |1.|Machine should be Electrically oriented|
-|2.|Scores should be displayed on machine|
-|3.|LED Lightings are required in the screen of the game|
-|4.|The machine should be light weight|
+|2.|the model involve a display to show the progress in the game time|
+|4.|The machine weight should be around 2.5 to 3kg's |
 |5.|The mode of gaming machine is offline|
 |6.|The machine should be user friendly|
+|7.|steel ball is used to play the game|
+|8.|A transparent plastic sheet, plywood, plastic is used to build the model|
+|9.|The machine is portable| 
 
 ### Problem definition version 1.1
-Design a Electricity oriented gaming machine in which scores are displayed on the screen, LED lightings are required in the screen of the game, it should be light weight and user-friendly.
+Design a Electricity oriented gaming machine in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable.
+
 ### 1.4 Identify Constraint
 step 1:Prepare a list of design constraints
 
@@ -50,10 +57,14 @@ step 1:Prepare a list of design constraints
 |1.|The cost of machine should be under 5000|
 |2.|The game will start after pressing single button|
 |3.|One member can play at a time|
-|4.|Overall dimension of the machine should be 3ft x 3ft x 3ft|
+|4.|Overall dimension of the machine should be 2ft x 2ft x 2ft|
+|5.|Above 5 years all can play this Game|
+
 
 ### Problem Definition version 1.2:
-Design a Electricity oriented gaming machine in which scores are displayed on the screen, LED lightings are required in the screen of the game, it should be light weight and user-friendly. The cost of machine should be under 5000 and the game has to start after pressing singlr button only one member can play the game and dimension of the machine should be 3ft x 3ft x 3ft
+Design a Electricity oriented gaming machine in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable. And cost of machine should be around under 5000,and game is going to start by pressing single button, Only one member can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game.
+
+
 
 ### 1.5 Establish Functions
 step 1:Prepare a list of design constraint
@@ -61,9 +72,11 @@ step 1:Prepare a list of design constraint
           Table 5:Functions identified
 |Sl.No.|Functions|
 |----------|----------------------------------------------|
-|1.|Anyone is fine whether the gaming machine is smart one with touch screen or it should include buttons|
-|2.|The game should played by kids also|
+|1.|It is entertaining for kids means Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home|
 
 ### Problem definition version 1.3:
-Design a Electricity oriented gaming machine in which scores are displayed on the screen, LED lightings are required in the screen of the game, it should be light weight and user-friendly. The cost of machine should be under 5000 and the game has to start after pressing single button. only one member can play the game and dimension of the machine should be 3ft x 3ft x 3ft.it was fine whether the gaming machine is smart one with touch screen or it should include buttons. And the game should played by kids also.
+Design a Electricity oriented gaming machine in which the model involve a display to show the progress in the game time ,The machine weight should be around 2.5 to 3kg's,The mode of gaming machine is offline, The machine should be user-friendly, steel ball is used to play the game, A transparent plastic sheet, plywood, plastic is used to build the model, The machine is portable. And cost of machine should be around under 5000,and game is going to start by pressing single button, Only one member can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game. and also this machine is entertaining for kids means Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home
+ 
+
+
 
