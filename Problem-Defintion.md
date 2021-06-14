@@ -11,17 +11,17 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |1.|Is machine should be user-friendly?|Yes|Objective|
 |2.|Should the machine is portable or fixed?|Portable|Objective|
 |3.|What would be the mode of Gaming Machine whether online or offlinewhere?|offline|Objective|
-|4.|what type of game it is i.e indoor/outdoor?|Indoor|Objective|
+|4.|What type of game it is i.e indoor/outdoor?|Indoor|Objective|
 |5.|What kind of material used to build the model?|A transparent plastic sheet, plywood, plastic|Objective|
 |6.|The Machine should be electrically oriented or battery oriented?|Electrical Oriented|Objective|
-|7.|what is the maximum cost of machine?|should not exceed 5000|Constraint|
+|7.|What is the maximum cost of machine?|should not exceed 5000|Constraint|
 |8.|How many players play the game at a time?|One|Constraints|
 |9.|What would be the  Overall dimension of the machine?|2ft x 2ft x 2ft|Constraint|
 |10.|What would be the weight of machine?|Around 2.0 to 2.5 kg|Objective|
 |11.|Does the model involve a display to show the progress in the game time?|Yes|Objective|
 |12.|Is the game will start after pressing single button or more buttons else?|Single button|Constraint|
 |13.|What age of peoples can play this game?|Above 5 years all can play this|Constraint|
-|14.|which type of ball is used?|steel ball|Objective|
+|14.|Which type of ball is used?|steel ball|Objective|
 |15.|What should be limit for the game machine working?|No limit(continuous)|Objective|
 |16.|What would be the shape of the model?|A right angled triangular prism with a very small angle|Objective|
 |17.|where the steel ball should go in maze?|The ball should go to its predetermined determination|Function|
