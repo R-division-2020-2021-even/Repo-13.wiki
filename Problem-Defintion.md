@@ -11,20 +11,20 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |1.|Is machine should be user-friendly?|Yes|Objective|
 |2.|Should the machine is portable or fixed?|Portable|Objective|
 |3.|What would be the mode of Gaming Machine whether online or offlinewhere?|offline|Objective|
-|4.|what type of game it is i.e indoor/outdoor?|indoor|objective|
+|4.|what type of game it is i.e indoor/outdoor?|indoor|Objective|
 |5.|What kind of material used to build the model?|A transparent plastic sheet, plywood, plastic|Objective|
 |6.|The Machine should be electrically oriented or battery oriented?|Electrical Oriented|Objective|
 |7.|what is the maximum cost of machine?|should not exceed 5000|Constraint|
 |8.|How many players play the game at a time?|One|Constraints|
 |9.|What would be the  Overall dimension of the machine?|2ft x 2ft x 2ft|Constraint|
-|10.|What would be the weight of machine?|2.0 to 2.5 kg|Objective|
+|10.|What would be the weight of machine?|Around 2.0 to 2.5 kg|Objective|
 |11.|Does the model involve a display to show the progress in the game time?|Yes|Objective|
-|12.|Is the game will start after pressing single button or more buttons else?|Single button|constraint|
+|12.|Is the game will start after pressing single button or more buttons else?|Single button|Constraint|
 |13.|What age of peoples can play this game?|Above 5 years all can play this|Constraint|
 |14.|which type of ball is used?|steel ball|Objective|
 |15.|What should be limit for the game machine working?|No limit(continuous)|Objective|
 |16.|What would be the shape of the model?|A right angled triangular prism with a very small angle|Objective|
-|17.|where the steel ball should go in maze?|The ball should go to its predetermined determination|function|
+|17.|where the steel ball should go in maze?|The ball should go to its predetermined determination|Function|
 |18.|How often it helpful for kids?|Instead of playing mobile/online games and wasting the eyes,they may play this interesting game in leisure time at home|Function|
 
 ### 1.2 Basic survey and requirements
@@ -82,7 +82,7 @@ step 1:Prepare a list of design constraint
 
 ### Problem definition version 1.3:
 Design a crazy ball gaming machine which is user friendly and portable in nature. A transparent plastic sheet, plywood, plastic is used to build the model and it acquires the shape of small right angled triagular prism, The game play is offline and indoor which is operated with electricity. The model involves a display to show the progress in the game time,the machine weight should be around 2.0 to 2.5kg's and steel ball is used to play the game.
-cost of machine should be around Rs_5000,and game is going to start by pressing single button,Only one player can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game. this game is kids friendly[i.e instead of playing online games and harming their eyes,they may use this crazy ball game].
+cost of machine should be around Rs_5000,and game is going to start by pressing single button,Only one player can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game.The ball should go to its predetermined determination.this game is kids friendly[i.e instead of playing online games and harming their eyes,they may use this crazy ball game].
 
 
  
