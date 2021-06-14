@@ -25,7 +25,7 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |15.|What should be limit for the game machine working?|No limit(continuous)|Objective|
 |16.|What would be the shape of the model?|A right angled triangular prism with a very small angle|Objective|
 |17.|where the steel ball should go in maze?|The ball should go to its predetermined determination|Function|
-|18.|what should be displayed when the game overs so to decide the winner?|Both score and time should be displayed|Function|
+|18.|What should be displayed when the game overs so to decide the winner?|Both score and time should be displayed|Function|
 |19.|How often it helpful for kids?|[Kids friendly]Instead of playing mobile/online games and wasting the eyes,they may play this interesting game in leisure time at home|Function|
 
 ### 1.2 Basic survey and requirements
