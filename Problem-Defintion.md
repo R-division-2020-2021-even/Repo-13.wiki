@@ -25,7 +25,8 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |15.|What should be limit for the game machine working?|No limit(continuous)|Objective|
 |16.|What would be the shape of the model?|A right angled triangular prism with a very small angle|Objective|
 |17.|where the steel ball should go in maze?|The ball should go to its predetermined determination|Function|
-|18.|How often it helpful for kids?|Instead of playing mobile/online games and wasting the eyes,they may play this interesting game in leisure time at home|Function|
+|18.|what should be displayed when the game overs so to decide the winner?|Both score and time should be displayed|Function|
+|19.|How often it helpful for kids?|[Kids friendly]Instead of playing mobile/online games and wasting the eyes,they may play this interesting game in leisure time at home|Function|
 
 ### 1.2 Basic survey and requirements
                   Table 2:Observation from a literature survey
@@ -77,12 +78,13 @@ step 1:Prepare a list of design constraint
           Table 5:Functions identified
 |Sl.No.|Functions|
 |----------|----------------------------------------------|
-|1.|where the steel ball should go in maze?|The ball should go to its predetermined determination|function|
-|2.|It is kids friendly.[Insted of playing online games and harming their eyes they may play this game in leisure time]
+|1.|The journey of ball to its predetermined destination|
+|2.|Both score and time taken should be displayed when the game overs so to decide the winner|
+|3.|It is kids friendly.[Insted of playing online games and harming their eyes they may play this game in leisure time]
 
 ### Problem definition version 1.3:
 Design a crazy ball gaming machine which is user friendly and portable in nature. A transparent plastic sheet, plywood, plastic is used to build the model and it acquires the shape of small right angled triagular prism, The game play is offline and indoor which is operated with electricity. The model involves a display to show the progress in the game time,the machine weight should be around 2.0 to 2.5kg's and steel ball is used to play the game.
-cost of machine should be around Rs_5000,and game is going to start by pressing single button,Only one player can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this Game.The ball should go to its predetermined determination.this game is kids friendly[i.e instead of playing online games and harming their eyes,they may use this crazy ball game].
+cost of machine should be around Rs_5000,and game is going to start by pressing single button,Only one player can play this game at a time, Overall dimension of the machine should be 2ft x 2ft x 2ft, Above 5 years all can play this game. The ball should go to its predetermined destination. Both score and time taken should be displayed when the game overs so to decide the winner.Game is kids friendly[i.e instead of playing online games and harming their eyes,they may use this crazy ball game].
 
 
  
