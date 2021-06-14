@@ -42,7 +42,7 @@ step 1: Prepare a list of design objectives
 |----------|----------------------------------------------|
 |1.|Machine should be Electrically oriented|
 |2.|the model involve a display to show the progress in the game time|
-|4.|The machine weight should be around 2.5 to 3kg's |
+|4.|The machine weight should be around 2.0 to 2.5kg's |
 |5.|The mode of gaming machine is offline|
 |6.|The machine should be user friendly|
 |7.|steel ball is used to play the game|
