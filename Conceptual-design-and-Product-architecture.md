@@ -1,3 +1,27 @@
 # Conceptual design and Product architecture
 
 ## 2.1 Establishing Functions
+
+Table 1:list of all identified functions
+
+|Sl.No|Functions from user perspective|Functions from designer perspective|
+|-------------|--------------------------|-------------------------------|
+|1.|Entertainment|Press on button|
+|2.|Gaming|Place ball in maze|
+|3.|       |Move ball in maze|
+|4.|       |Sense the moving ball|
+|5.|       |Trace the path for steel ball|
+|6.|       |Control speed of the ball|
+|7.|       |Journey of the ball to predetermined destination|
+|8.|       |Assigning scores to sensors|
+|9.|       |Alert sound after game over|
+|10.|      |Display score|
+|11.|      |Display time|
+
+## 2.2 Function tree
+
+
+				
+
+            
+
