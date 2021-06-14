@@ -7,23 +7,7 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
                         Table 1: Questions and Answers
 
 |Sl.No.|Questions|Answers|Objective/Function/Constraint|
-|-------|---------------------------------------|---------------------------------|--------------------------|
-|1.|The Machine should be battery oriented or electrical?|Electrical Oriented|Objective|
-|2.|The cost of machine should be what?|Under 5000|Constraint|
-|3.|Does the model involve a display to show the progress in the game time?|Yes|Objective|
-|4.|The game will start after pressing single button or more buttons else?|Single button|constraint|
-|5.|How many members play at a time?|One|Constraints|
-|6.|What should be Overall dimension of the machine?|2ft x 2ft x 2ft|Constraint|
-|7.|What would be the weight of machine?|2.5 to 3 kg|Objective|
-|8.|What would be the mode of Gaming Machine whether online or offline?|offline|Objective|
-|9.|What age of peoples can play this game?|Above 5 years all can play this|Constraint|
-|10.|Is machine should be user-friendly?|Yes|Objective|
-|11.|What kind of material used to build the model?|A transparent plastic sheet, plywood, plastic|Objective|
-|12.|which type of ball is used?|steel ball|Objective|
-|13.|What should be limit for the game machine working?|No limit|Objective|
-|14.|Should the machine is portable or fixed?|Portable|Objective|
-|15.|What would be the shape of the model?|A right angled triangular prism with a very small angle|Objective|
-|16.|How often it helpful for kids?|Instead of playing mobile games n Destroying the eyes , they may use this interesting game to play in home|Function|
+|-------|---------------------------------------|---------------------------------|---------
 
 ### 1.2 Basic survey and requirements
                   Table 2:Observation from a literature survey
