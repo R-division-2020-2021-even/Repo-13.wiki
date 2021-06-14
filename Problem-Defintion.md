@@ -24,7 +24,8 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |14.|which type of ball is used?|steel ball|Objective|
 |15.|What should be limit for the game machine working?|No limit(continuous)|Objective|
 |16.|What would be the shape of the model?|A right angled triangular prism with a very small angle|Objective|
-|17.|How often it helpful for kids?|Instead of playing mobile/online games and wasting the eyes,they may play this interesting game in leisure time at home|Function|
+|17.|where the steel ball should go in maze?|The ball should go to its predetermined determination|function|
+|18.|How often it helpful for kids?|Instead of playing mobile/online games and wasting the eyes,they may play this interesting game in leisure time at home|Function|
 
 ### 1.2 Basic survey and requirements
                   Table 2:Observation from a literature survey
@@ -76,7 +77,8 @@ step 1:Prepare a list of design constraint
           Table 5:Functions identified
 |Sl.No.|Functions|
 |----------|----------------------------------------------|
-|1.|It is kids friendly.[Insted of playing online games and harming their eyes they may play this game in leisure time]
+|1.|where the steel ball should go in maze?|The ball should go to its predetermined determination|function|
+|2.|It is kids friendly.[Insted of playing online games and harming their eyes they may play this game in leisure time]
 
 ### Problem definition version 1.3:
 Design a crazy ball gaming machine which is user friendly and portable in nature. A transparent plastic sheet, plywood, plastic is used to build the model and it acquires the shape of small right angled triagular prism, The game play is offline and indoor which is operated with electricity. The model involves a display to show the progress in the game time,the machine weight should be around 2.0 to 2.5kg's and steel ball is used to play the game.
