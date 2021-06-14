@@ -1,4 +1,4 @@
-# Pugh chart
+# 3.1 Pugh chart
 
 |Objectives|weights|
 |---------------|---------------|
@@ -19,7 +19,7 @@
 |Score (-)| |6|42| |30|					
 |Total| |42|-33| |-16|	
 
-# Justification	
+# 3.2 Justification	
 
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |---------------------|----------------------------------|----------------------------|--------------------------------------------------------------|
@@ -42,5 +42,8 @@
 |  |Ease of Use|+|operating rotating is not easy|
 |  |Portability|-|not safe for children|		
 |  |Use of Standard Parts|+|use of rotating arm not so durable|		
-|  |Cost|--|use of mechanical parts|		
+|  |Cost|--|use of mechanical parts|
+
+
+# 3.3 Selected design drawing		
 		
