@@ -32,7 +32,7 @@ Table 1:list of all identified functions
 ![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(169).png)
 
 
-## 2.4 4 Concepts
+## 2.4 Four Concepts
 
 
 ![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(171).png)
