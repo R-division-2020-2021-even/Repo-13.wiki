@@ -11,7 +11,7 @@ A new shopping mall in hubballi is interested in having an innovative interactiv
 |1.|Is machine should be user-friendly?|Yes|Objective|
 |2.|Should the machine is portable or fixed?|Portable|Objective|
 |3.|What would be the mode of Gaming Machine whether online or offlinewhere?|offline|Objective|
-|4.|what type of game it is i.e indoor/outdoor?|indoor|Objective|
+|4.|what type of game it is i.e indoor/outdoor?|Indoor|Objective|
 |5.|What kind of material used to build the model?|A transparent plastic sheet, plywood, plastic|Objective|
 |6.|The Machine should be electrically oriented or battery oriented?|Electrical Oriented|Objective|
 |7.|what is the maximum cost of machine?|should not exceed 5000|Constraint|
