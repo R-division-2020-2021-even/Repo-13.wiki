@@ -29,6 +29,9 @@ Table 1:list of all identified functions
 ## 2.3 Establishing means-Morphological Chart
 
 
+![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(169).png)
+
+
 
 				
 
