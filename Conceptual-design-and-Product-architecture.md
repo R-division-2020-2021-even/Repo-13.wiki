@@ -14,9 +14,10 @@ Table 1:list of all identified functions
 |6.|       |Control speed of the ball|
 |7.|       |Journey of the ball to predetermined destination|
 |8.|       |Assigning scores to sensors|
-|9.|       |Alert sound after game over|
-|10.|      |Display score|
-|11.|      |Display time|
+|9.|       |Update the score|
+|10.|      |Alert sound after game over|
+|11.|      |Display score|
+|12.|      |Display time|
 
 ## 2.2 Function tree
 
