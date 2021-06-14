@@ -15,32 +15,32 @@
 |Portability|7|+|-|datum|-|	
 |Use of standard parts|6|-|--|datum|+|
 |Cost|7|+|-|datum|--|	
-|Score(+)|					
-|Score (-)|					
-|Total|	
+|Score(+)| |48|9| |14|					
+|Score (-)| |6|42| |30|					
+|Total| |42|-33| |-16|	
 
 # Justification	
 
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |---------------------|----------------------------------|----------------------------|--------------------------------------------------------------|
-|1|Safety|		
-|  |Ease of Use|		
-|  |Portability|		
-|  |Use of Standard Parts|		
-|  |Cost|		
-|2|Safety|		
-| |Ease of Use|		
-|  |Portability|		
-|  |Use of Standard Parts|		
-|  |Cost|		
-|3|Safety|		
-|  |Ease of Use|		
-|  |Portability|		
-|  |Use of Standard Parts|		
-|  |Cost|	
-|4|Safety|		
-|  |Ease of Use|	
-|  |Portability|		
-|  |Use of Standard Parts|		
-|  |Cost|		
+|1|Safety|++|there is no manual operation|		
+|  |Ease of Use|++|no manula operation, mostly automatic|		
+|  |Portability|+|can be operated by all age groups|		
+|  |Use of Standard Parts|-|use of cost efficient materials and durable ones|		
+|  |Cost|+|less use of costly materials|		
+|2|Safety|+|use of sring loaded launcher is not so safe|		
+| |Ease of Use|--|manually operated launcher|	
+|  |Portability|-|cannot be operated by children below 8|	
+|  |Use of Standard Parts|--|springs are not so durable|		
+|  |Cost|-|less use of costly materials|		
+|3|Safety|Datum|manula launcher is not so safe|		
+|  |Ease of Use|Datum|not so easy to launch the ball with hands|		
+|  |Portability|Datum|not safe for children|		
+|  |Use of Standard Parts|Datum|not using automative launchers|		
+|  |Cost|Datum|less costly because of manual usage|	
+|4|Safety|-|rotating arms can be harmful|	
+|  |Ease of Use|+|operating rotating is not easy|
+|  |Portability|-|not safe for children|		
+|  |Use of Standard Parts|+|use of rotating arm not so durable|		
+|  |Cost|--|use of mechanical parts|		
 		
