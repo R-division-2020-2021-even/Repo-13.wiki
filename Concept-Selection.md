@@ -36,7 +36,7 @@
 |3|Safety|Datum|manula launcher is not so safe|		
 |  |Ease of Use|Datum|not so easy to launch the ball with hands|		
 |  |Portability|Datum|not safe for children|		
-|  |Use of Standard Parts|Datum|not using auto![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2011.05.09%20PM.jpeg)mative launchers|		
+|  |Use of Standard Parts|Datum|not using automative launchers|		
 |  |Cost|Datum|less costly because of manual usage|	
 |4|Safety|-|rotating arms can be harmful|	
 |  |Ease of Use|+|operating rotating is not easy|
