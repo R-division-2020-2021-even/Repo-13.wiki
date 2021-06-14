@@ -132,7 +132,7 @@
 
 
 
-![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(173).png)
+![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/model%203.jpeg)
 
 
 
