@@ -70,6 +70,14 @@
 
 
 
+
+
+
+
+
+
+
+
 ![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(188).png)
 
 
@@ -133,9 +141,7 @@
 
 
 
-
-
-![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/model%203.jpeg)
+![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(189).png)
 
 
 
