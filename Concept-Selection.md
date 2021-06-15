@@ -50,8 +50,7 @@
 
 
 
-![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(176).png)
-
+![photo](https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(187).png)
 
 
 
