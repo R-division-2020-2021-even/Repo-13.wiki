@@ -33,12 +33,12 @@
 |  |Portability|-|cannot be operated by children below 8|	
 |  |Use of Standard Parts|--|springs are not so durable|		
 |  |Cost|-|less use of costly materials|		
-|3|Safety|Datum|manula launcher is not so safe|		
+|3|Safety|Datum|Wall mounted is not safe|		
 |  |Ease of Use|Datum|not so easy to launch the ball with hands|		
 |  |Portability|Datum|not safe for children|		
 |  |Use of Standard Parts|Datum|not using automative launchers|		
 |  |Cost|Datum|less costly because of manual usage|	
-|4|Safety|-|rotating arms can be harmful|	
+|4|Safety|-|Wall mounted is not safe|	
 |  |Ease of Use|+|operating rotating is not easy|
 |  |Portability|-|not safe for children|		
 |  |Use of Standard Parts|+|use of rotating arm not so durable|		
