@@ -6,4 +6,4 @@
 
 
 
-                    Lets play the game in this game centre and enjoy 
+                    LETS PLAY THE GAME IN THIS GAME CENTRE AND HAVE YOUR MEMORABLE TIME.
