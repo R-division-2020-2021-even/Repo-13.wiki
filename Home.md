@@ -7,8 +7,8 @@
 
 
                       Let`s go
-            👾🎸🎳🚴
-🏄🎷🏂⚽
+                      👾🎸🎳🚴
+                      🏄🎷🏂⚽
 
 
                 LETS PLAY THE GAME IN THIS GAME CENTRE AND HAVE YOUR MEMORABLE TIME.
