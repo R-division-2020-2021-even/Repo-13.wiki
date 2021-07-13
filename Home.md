@@ -2,8 +2,7 @@
                                👾🎸🎳🚴
                                🏄🎷🏂⚽
 
-
-                LETS PLAY THE GAME IN THIS GAME CENTER AND HAVE YOUR MEMORABLE TIME.
+               LETS PLAY THE GAME IN THIS GAME CENTER AND HAVE YOUR MEMORABLE TIME.
 
 
 
