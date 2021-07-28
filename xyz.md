@@ -1,1 +1,0 @@
-https://github.com/R-division-2020-2021-even/Repo-13/blob/main/Assembly%20of%203D%20model.zip
